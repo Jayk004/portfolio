@@ -14,24 +14,24 @@
 
 </head>
 
-<body>
-    <div class="signup-form">
-        <h2>Sign Up</h2>
+<body class="auth-page">
+    <div class="signup-form auth-card">
+        <a class="back-home" href="index.html">Back to Home</a>
+        <h2>Create Account</h2>
+        <p class="auth-text">Join and stay connected with Jay's latest portfolio updates.</p>
         <form>
             <label for="username">Username</label>
-            <input type="text" id="username" placeholder="Enter your username" required>
-            <label for="email">Email</label>
-            <input type="email" id="email" placeholder="Enter your email" required>
-            <label for="password">Password</label>
-            <input type="password" id="password" maxlength="6" placeholder="Enter your password" required><br><br>
-            <div>
-                <button type="submit">Sign Up</button>
-            </div>
-        </form>
-    </div>
+            <input type="text" id="username" placeholder="Enter your username" autocomplete="username" required>
 
-    <div class="login-link">
-        <p>Already signed up? <a href="signin.html" target="_blank">Signin here</a></p>
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" autocomplete="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Create your password" autocomplete="new-password" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+        <p class="auth-switch">Already signed up? <a href="signin.html">Sign in here</a></p>
     </div>
 
 </body>
